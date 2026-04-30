@@ -48,15 +48,16 @@ body {
 .area-projeto {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 35px;
+  gap: 25px;
   align-items: stretch;
+  margin-bottom: 40px;
 }
 
 /* CARD INFO */
 .card-info {
   background: #1e293b;
   border-radius: 20px;
-  padding: 30px;
+  padding: 25px;
   border: 1px solid #334155;
   display: flex;
   flex-direction: column;
@@ -69,21 +70,21 @@ body {
 
 .card-info p {
   color: #94a3b8;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
 
 /* STATUS */
 .status-box {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   font-size: 0.95rem;
 }
 
 /* BOTÃO */
 .btn-principal {
   width: 100%;
-  padding: 14px;
+  padding: 12px;
   border-radius: 12px;
   border: none;
   background: #3b82f6;
@@ -95,7 +96,7 @@ body {
 
 .btn-principal:hover {
   background: #2563eb;
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
 /* PEÇA */
@@ -108,13 +109,14 @@ body {
   padding: 25px;
   transition: all 0.3s ease;
   border: 1px solid #334155;
+  background: #0f172a;
 }
 
-/* CONTEÚDO INTERNO */
+/* CONTEÚDO */
 .peca-conteudo {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 /* ÍCONE */
@@ -124,34 +126,49 @@ body {
 
 /* BLOQUEADA */
 .peca.bloqueada {
-  background: #0f172a;
   color: #64748b;
-  cursor: not-allowed;
   opacity: 0.7;
+  cursor: not-allowed;
 }
 
 /* ATIVA */
 .peca.ativa {
-  background: linear-gradient(135deg, #16a34a, #4ade80);
-  color: #022c22;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #052e16;
   cursor: pointer;
   transform: scale(1.03);
   border: 1px solid #22c55e;
   box-shadow: 0 10px 25px rgba(34, 197, 94, 0.35);
 }
 
-/* HOVER só quando ativa */
+/* HOVER ATIVA */
 .peca.ativa:hover {
   transform: scale(1.06);
-  box-shadow: 0 15px 35px rgba(74, 222, 128, 0.6);
+  box-shadow: 0 15px 35px rgba(34, 197, 94, 0.5);
 }
 
-/* TEXTO PEÇA */
-#tituloPeca {
-  font-size: 1.3rem;
+/* TEXTO */
+.peca h3 {
+  font-size: 1.2rem;
 }
 
-#textoPeca {
-  font-size: 0.95rem;
-  opacity: 0.8;
+.peca p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.contador-box {
+  margin-top: 15px;
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+.contador-box strong {
+  color: #22c55e;
 }
