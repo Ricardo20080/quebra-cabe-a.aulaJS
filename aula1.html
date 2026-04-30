@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript e DOM - Aula</title>
+
+  <link rel="stylesheet" href="css/aula1.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <h1>JavaScript e o DOM</h1>
+
+    <section>
+      <h2>Objetivo da Aula</h2>
+      <ul>
+        <li>Entender como o JavaScript funciona no navegador</li>
+        <li>Aprender o que é o DOM e sua estrutura</li>
+        <li>Selecionar elementos da página</li>
+        <li>Manipular conteúdo e estilos</li>
+        <li>Responder a eventos do usuário</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>O que é o DOM?</h2>
+      <p><strong>DOM (Document Object Model)</strong> é uma representação em forma de árvore do HTML.</p>
+      <p>Cada elemento vira um "nó" que pode ser acessado e modificado com JavaScript.</p>
+    </section>
+
+    <section>
+      <h2>Estrutura do DOM</h2>
+      <pre>
+html
+ └── body
+      ├── h1
+      ├── section
+      │     └── p
+      └── button
+      </pre>
+    </section>
+
+    <section>
+      <h2>Exemplo de Manipulação</h2>
+      <p>Com JavaScript podemos alterar elementos assim:</p>
+
+      <pre>
+const titulo = document.querySelector("h1");
+titulo.textContent = "Novo título!";
+      </pre>
+    </section>
+
+    <section>
+      <h2>Eventos</h2>
+      <p>Eventos permitem que a página reaja ao usuário:</p>
+
+      <pre>
+const botao = document.querySelector("button");
+
+botao.addEventListener("click", () => {
+  alert("Você clicou!");
+});
+      </pre>
+    </section>
+
+    <section>
+      <h2>Conclusão</h2>
+      <p>JavaScript não altera diretamente o HTML, mas sim o DOM — que reflete a página em tempo real.</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
