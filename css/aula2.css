@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(160deg, #0f172a, #1e293b);
+  font-family: 'Inter', Arial, sans-serif;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
